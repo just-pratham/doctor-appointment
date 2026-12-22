@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1f3a">
+    <title>CarePoint | AI Powered Doctor Appointment Platform</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<div th:replace="~{fragments :: navbar}"></div>
+<main>
+    <section class="hero-section">
+        <div class="container py-5">
+            <div class="row align-items-center g-5 py-lg-5">
+                <div class="col-lg-7">
+                    <span class="eyebrow"><i class="bi bi-shield-check me-2"></i>CARE, CONNECTED</span>
+                    <h1 class="display-4 fw-bold mt-3">AI Powered Doctor<br>Appointment Platform</h1>
+                    <p class="lead mt-3 hero-copy">
+                        A simpler way to find the right care. Meet trusted specialists, manage visits, and get answers with your AI assistant.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+                        <a class="btn btn-primary btn-lg" th:href="@{/appointments-ui}">
+                            Book an appointment <i class="bi bi-arrow-up-right ms-2"></i>
+                        </a>
+                        <a class="btn btn-hero-outline btn-lg" th:href="@{/doctors-ui}">
+                            Explore doctors
+                        </a>
+                    </div>
+                    <div class="hero-trust mt-5 d-flex flex-wrap gap-4">
+                        <span><i class="bi bi-check-circle-fill me-2"></i>Easy appointment booking</span>
+                        <span><i class="bi bi-check-circle-fill me-2"></i>Care when you need it</span>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="hero-visual">
+                        <div class="hero-orbit orbit-one"></div>
+                        <div class="hero-orbit orbit-two"></div>
+                        <div class="hero-center-icon"><i class="bi bi-heart-pulse-fill"></i></div>
+                        <div class="floating-card floating-card-top">
+                            <span class="floating-icon"><i class="bi bi-calendar2-check"></i></span>
+                            <span><strong>Care, on your time</strong><small>Simple appointment booking</small></span>
+                        </div>
+                        <div class="floating-card floating-card-bottom">
+                            <span class="floating-icon floating-icon-blue"><i class="bi bi-stars"></i></span>
+                            <span><strong>Your AI assistant</strong><small>Answers at your fingertips</small></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="container py-5">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+            <div>
+                <span class="eyebrow">YOUR CARE HUB</span>
+                <h2 class="h2 fw-bold mt-2 mb-0">Everything you need, in one place</h2>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-6 col-xl-3">
+                <a class="quick-link-card" th:href="@{/users-ui}">
+                    <span class="quick-link-icon"><i class="bi bi-people"></i></span>
+                    <h3 class="h5 mt-4">Manage users</h3>
+                    <p class="text-secondary mb-0">Register and browse platform users.</p>
+                    <span class="card-arrow">Open users <i class="bi bi-arrow-right"></i></span>
+                </a>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <a class="quick-link-card" th:href="@{/doctors-ui}">
+                    <span class="quick-link-icon"><i class="bi bi-person-badge"></i></span>
+                    <h3 class="h5 mt-4">Find a doctor</h3>
+                    <p class="text-secondary mb-0">Explore our doctors and their specialties.</p>
+                    <span class="card-arrow">Browse doctors <i class="bi bi-arrow-right"></i></span>
+                </a>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <a class="quick-link-card" th:href="@{/appointments-ui}">
+                    <span class="quick-link-icon"><i class="bi bi-calendar2-plus"></i></span>
+                    <h3 class="h5 mt-4">Book an appointment</h3>
+                    <p class="text-secondary mb-0">Choose a doctor and request a convenient time.</p>
+                    <span class="card-arrow">Book now <i class="bi bi-arrow-right"></i></span>
+                </a>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <a class="quick-link-card" th:href="@{/ai-ui}">
+                    <span class="quick-link-icon"><i class="bi bi-stars"></i></span>
+                    <h3 class="h5 mt-4">Ask the AI assistant</h3>
+                    <p class="text-secondary mb-0">Ask a general question or search uploaded FAQs.</p>
+                    <span class="card-arrow">Ask a question <i class="bi bi-arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="site-footer">
+    <div class="container py-4 text-secondary small d-flex justify-content-between">
+        <span>CarePoint Health</span><span>Care, connected.</span>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
